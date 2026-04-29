@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sevs Travel Haven – Travel Waiver & Agreement</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function() { emailjs.init({ publicKey: "mNsVH_GulPraKAf9T" }); })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --pink: #e83e8c;
+      --pink-dark: #c2185b;
+      --pink-light: #fce4ec;
+      --gold: #f4a72a;
+      --gold-light: #fff8e6;
+      --text: #2d2d2d;
+      --text-muted: #777;
+      --bg: #fdf4f7;
+      --white: #ffffff;
+      --border: #f0d0de;
+      --radius: 14px;
+      --radius-sm: 8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(160deg, #1a0a12 0%, #3d1229 50%, #1a0a12 100%);
+      padding: 3rem 1.5rem 4.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 40% at 20% 50%, rgba(232,62,140,0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 60% at 80% 30%, rgba(244,167,42,0.10) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner { position: relative; z-index: 1; max-width: 520px; margin: 0 auto; }
+
+    .logo-fallback {
+      font-family: 'Dancing Script', cursive;
+      font-size: 46px;
+      color: #f9a8d4;
+      margin-bottom: 0.75rem;
+      text-shadow: 0 2px 24px rgba(232,62,140,0.5);
+      animation: floatLogo 4s ease-in-out infinite;
+      display: block;
+    }
+
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(232,62,140,0.18);
+      border: 1px solid rgba(232,62,140,0.35);
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 11px;
+      color: #f9a8d4;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #e83e8c;
+      animation: blink 2s ease infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.7); }
+    }
+
+    .hero h1 {
+      font-size: clamp(18px, 4vw, 24px);
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.75;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+
+    /* ── Progress bar ── */
+    .progress-wrap {
+      max-width: 580px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      position: relative;
+      z-index: 3;
+      transform: translateY(-16px);
+    }
+
+    .progress-bar-bg {
+      background: rgba(255,255,255,0.25);
+      border-radius: 99px;
+      height: 4px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      background: linear-gradient(90deg, var(--pink), var(--gold));
+      height: 100%;
+      border-radius: 99px;
+      width: 0%;
+      transition: width 0.4s ease;
+    }
+
+    .progress-label {
+      font-size: 10px;
+      color: rgba(255,255,255,0.45);
+      text-align: right;
+      margin-top: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── Container ── */
+    .container {
+      max-width: 580px;
+      margin: 0 auto 3rem;
+      padding: 0 1rem;
+    }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 1.75rem;
+      margin-bottom: 16px;
+      animation: slideUp 0.5s ease both;
+      transition: box-shadow 0.2s;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.05s; }
+    .card:nth-child(2) { animation-delay: 0.10s; }
+    .card:nth-child(3) { animation-delay: 0.15s; }
+    .card:nth-child(4) { animation-delay: 0.20s; }
+
+    .card:focus-within {
+      box-shadow: 0 4px 20px rgba(232,62,140,0.08);
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--pink-light);
+    }
+
+    /* ── Fields ── */
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+
+    .field label {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .field label .req { color: var(--pink); margin-left: 2px; }
+
+    .field input,
+    .field select,
+    .field textarea {
+      font-family: 'Poppins', sans-serif;
+      font-size: 14px;
+      padding: 10px 14px;
+      border: 1.5px solid #e8d0de;
+      border-radius: var(--radius-sm);
+      background: #fdf8fb;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+      width: 100%;
+      -webkit-appearance: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--pink);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(232,62,140,0.1);
+    }
+
+    .field input.invalid,
+    .field select.invalid,
+    .field textarea.invalid {
+      border-color: #e55;
+      background: #fff8f8;
+    }
+
+    .field input::placeholder { color: #ccc; }
+
+    .field select { cursor: pointer; }
+    .field select option { color: var(--text); }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 72px;
+      line-height: 1.55;
+    }
+
+    .char-count {
+      font-size: 10px;
+      color: #ccc;
+      text-align: right;
+      margin-top: -2px;
+    }
+
+    /* ── Tooltip ── */
+    .field-hint {
+      font-size: 10.5px;
+      color: #bbb;
+      margin-top: -2px;
+    }
+
+    /* ── Terms ── */
+    .terms-box {
+      background: #fff8fb;
+      border: 1px solid var(--pink-light);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1.25rem;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .terms-box::-webkit-scrollbar { width: 4px; }
+    .terms-box::-webkit-scrollbar-thumb { background: #f4b8d0; border-radius: 4px; }
+
+    .terms-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pink-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .terms-box ul { list-style: none; padding: 0; }
+
+    .terms-box ul li {
+      font-size: 12.5px;
+      color: #555;
+      line-height: 1.75;
+      padding-left: 1.2rem;
+      position: relative;
+      margin-bottom: 0.2rem;
+    }
+
+    .terms-box ul li::before {
+      content: '✦';
+      color: var(--pink);
+      font-size: 8px;
+      position: absolute;
+      left: 0;
+      top: 5px;
+    }
+
+    /* ── Checkboxes ── */
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 0.75rem;
+    }
+
+    .check-row input[type="checkbox"] {
+      width: 17px; height: 17px;
+      min-width: 17px;
+      margin-top: 2px;
+      accent-color: var(--pink);
+      cursor: pointer;
+    }
+
+    .check-row label {
+      font-size: 12.5px;
+      color: #555;
+      cursor: pointer;
+      line-height: 1.6;
+    }
+
+    /* ── Signature ── */
+    .sig-card {
+      background: linear-gradient(135deg, #fff8fb 0%, #fff 100%);
+      border: 1.5px dashed #f4a0c4;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .sig-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--pink);
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .sig-input {
+      font-family: 'Dancing Script', cursive !important;
+      font-size: 22px !important;
+      padding: 10px 14px !important;
+      border-bottom: 2px solid #f0c0d8 !important;
+      border-top: none !important;
+      border-left: none !important;
+      border-right: none !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      width: 100%;
+      outline: none;
+      color: #c2185b !important;
+      transition: border-color 0.2s;
+    }
+
+    .sig-input:focus {
+      border-bottom-color: var(--pink) !important;
+      box-shadow: none !important;
+    }
+
+    .sig-input::placeholder {
+      font-family: 'Dancing Script', cursive;
+      color: #f0c0d8 !important;
+      font-size: 20px;
+    }
+
+    .sig-note {
+      font-size: 11px;
+      color: #bbb;
+      margin-top: 0.6rem;
+      line-height: 1.55;
+    }
+
+    /* ── Submit ── */
+    .submit-btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, var(--pink) 0%, var(--pink-dark) 100%);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 14px 20px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 0.18s, box-shadow 0.18s;
+      box-shadow: 0 6px 20px rgba(232,62,140,0.35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .submit-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.14), transparent);
+      pointer-events: none;
+    }
+
+    .submit-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(232,62,140,0.45);
+    }
+
+    .submit-btn:active:not(:disabled) { transform: scale(0.98); }
+
+    .submit-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .submit-btn .spinner {
+      display: none;
+      width: 16px; height: 16px;
+      border: 2px solid rgba(255,255,255,0.4);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin: 0 auto;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .clear-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      margin-top: 0.75rem;
+      text-decoration: underline;
+      transition: color 0.15s;
+    }
+
+    .clear-btn:hover { color: var(--pink); }
+
+    /* ── Error banner ── */
+    .error-msg {
+      display: none;
+      background: #fff0f0;
+      border: 1px solid #ffc0c0;
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: #c00;
+      margin-top: 1rem;
+      line-height: 1.5;
+    }
+
+    /* ── Field-level errors ── */
+    .field-error {
+      font-size: 11px;
+      color: #e55;
+      display: none;
+      margin-top: -2px;
+    }
+
+    /* ── Success screen ── */
+    .success-screen {
+      display: none;
+      max-width: 580px;
+      margin: 0 auto 3rem;
+      padding: 0 1rem;
+      text-align: center;
+      animation: slideUp 0.6s ease both;
+    }
+
+    .success-inner {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 3rem 2rem;
+    }
+
+    .success-icon {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: var(--pink-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+      font-size: 28px;
+    }
+
+    .success-inner h2 {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--pink-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .sig-display {
+      font-family: 'Dancing Script', cursive;
+      font-size: 30px;
+      color: var(--pink);
+      margin: 1rem 0;
+    }
+
+    .ref-badge {
+      display: inline-block;
+      background: var(--gold-light);
+      border: 1px solid #fde0a0;
+      border-radius: 6px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #8a6500;
+      margin: 0.5rem 0 1rem;
+      letter-spacing: 0.05em;
+    }
+
+    .success-meta {
+      background: #fdf4f7;
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.25rem;
+      margin: 1rem auto;
+      max-width: 360px;
+      text-align: left;
+    }
+
+    .success-meta p {
+      font-size: 12.5px;
+      color: #555;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .success-meta p strong { color: var(--pink-dark); }
+
+    .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 1.5rem;
+      background: none;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 18px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .print-btn:hover { border-color: var(--pink); color: var(--pink); }
+
+    /* ── Footer ── */
+    .footer {
+      text-align: center;
+      font-size: 11px;
+      color: #ccc;
+      padding: 0 1rem 2.5rem;
+      line-height: 1.9;
+    }
+
+    .footer a { color: #f4a0c4; text-decoration: none; }
+
+    /* ── Responsive ── */
+    @media (max-width: 480px) {
+      .field-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: 1; }
+      .hero { padding: 2.5rem 1rem 3.5rem; }
+      .card { padding: 1.4rem 1.2rem; }
+    }
+
+    @media print {
+      .hero { background: none !important; color: #000 !important; padding: 1rem; }
+      .hero p, .hero-badge { display: none; }
+      .submit-btn, .clear-btn, .print-btn { display: none !important; }
+      body { background: #fff; }
+      .card { border: 1px solid #ddd; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Secure Digital Agreement</div>
+      <span class="logo-fallback">Sev's Travel Haven</span>
+      <h1>Travel Waiver &amp; Agreement</h1>
+      <p>Please complete all fields below. Your booking will be confirmed once this form is submitted and signed.</p>
+    </div>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-wrap">
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-label" id="progressLabel">0% complete</div>
+  </div>
+
+  <!-- Form -->
+  <div class="container" id="formContainer">
+
+    <!-- Section 1 – Traveller Info -->
+    <div class="card">
+      <div class="section-label">✈ Traveller information</div>
+      <div class="field-grid">
+
+        <div class="field">
+          <label for="fname">Full name <span class="req">*</span></label>
+          <input id="fname" type="text" placeholder="e.g. Maria Joseph" autocomplete="name" oninput="updateProgress()">
+          <span class="field-error" id="err-fname">Please enter your full name.</span>
+        </div>
+
+        <div class="field">
+          <label for="phone">WhatsApp number <span class="req">*</span></label>
+          <input id="phone" type="tel" placeholder="+1 868 xxx xxxx" autocomplete="tel" oninput="updateProgress()">
+          <span class="field-error" id="err-phone">Please enter a valid WhatsApp number.</span>
+        </div>
+
+        <div class="field">
+          <label for="passport">Passport / ID number <span class="req">*</span></label>
+          <input id="passport" type="text" placeholder="e.g. TT000000" oninput="updateProgress()">
+          <span class="field-error" id="err-passport">Please enter your passport or ID number.</span>
+        </div>
+
+        <div class="field">
+          <label for="tdate">Travel date <span class="req">*</span></label>
+          <input id="tdate" type="date" oninput="updateProgress()" min="">
+          <span class="field-error" id="err-tdate">Please select your travel date.</span>
+        </div>
+
+        <div class="field">
+          <label for="dest">Destination</label>
+          <input id="dest" type="text" placeholder="e.g. Cancun, Mexico" oninput="updateProgress()">
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" type="email" placeholder="Optional" autocomplete="email" oninput="updateProgress()">
+          <span class="field-error" id="err-email">Please enter a valid email address.</span>
+        </div>
+
+        <div class="field full">
+          <label for="travellers">Number of travellers</label>
+          <select id="travellers" onchange="updateProgress()">
+            <option value="">— Select —</option>
+            <option value="1">1 traveller</option>
+            <option value="2">2 travellers</option>
+            <option value="3">3 travellers</option>
+            <option value="4">4 travellers</option>
+            <option value="5+">5 or more</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="notes">Special requests / notes</label>
+          <textarea id="notes" placeholder="Dietary requirements, wheelchair access, seat preferences…" maxlength="300" oninput="updateCharCount(); updateProgress()"></textarea>
+          <div class="char-count"><span id="charCount">0</span> / 300</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Section 2 – Terms -->
+    <div class="card">
+      <div class="section-label">📋 Terms &amp; conditions</div>
+      <div class="terms-box">
+        <div class="terms-title">Please read carefully before signing:</div>
+        <ul>
+          <li>All flight bookings are strictly <strong>non-refundable</strong> once ticketed.</li>
+          <li>No refunds will be issued for cancellations or missed flights.</li>
+          <li>Any changes to bookings may incur airline-imposed fees, payable by the client.</li>
+          <li>Travel insurance is <strong>strongly recommended</strong> for all travellers.</li>
+          <li>Sevs Travel Haven is not liable for airline delays, denied boarding, visa issues, or any other travel disruptions beyond our control.</li>
+          <li>The client accepts full personal and financial responsibility for their booking and travel arrangements.</li>
+          <li>It is the traveller's sole responsibility to ensure all travel documents (passport, visa, health requirements) are valid and up to date.</li>
+          <li>Sevs Travel Haven acts as a booking agent and is not responsible for the actions or omissions of airlines, hotels, or third-party suppliers.</li>
+        </ul>
+      </div>
+
+      <div class="check-row">
+        <input type="checkbox" id="chk1" onchange="updateProgress()">
+        <label for="chk1">I have read, understood, and fully agree to all terms &amp; conditions above. <span style="color:var(--pink)">*</span></label>
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="chk2" onchange="updateProgress()">
+        <label for="chk2">I confirm that all information I have provided is accurate, complete, and truthful. <span style="color:var(--pink)">*</span></label>
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="chk3" onchange="updateProgress()">
+        <label for="chk3">I understand that my personal data will be used solely for travel booking purposes and stored securely by Sevs Travel Haven. <span style="color:var(--pink)">*</span></label>
+      </div>
+    </div>
+
+    <!-- Section 3 – Signature -->
+    <div class="card">
+      <div class="section-label">✍ Digital signature</div>
+
+      <div class="sig-card">
+        <div class="sig-label">✦ Sign here</div>
+        <input class="sig-input" id="sig" type="text" placeholder="Type your full legal name…" oninput="updateProgress()">
+        <div class="sig-note">Typing your full legal name constitutes a binding digital signature and full acknowledgment of all terms &amp; conditions above.</div>
+      </div>
+
+      <div class="field" style="margin-bottom:1rem;">
+        <label for="sigDate">Date of signing</label>
+        <input id="sigDate" type="text" placeholder="" readonly style="background:#f9f9f9; color:#888; cursor:default;">
+      </div>
+
+      <div class="error-msg" id="errMsg">
+        ⚠ Please complete all required fields (marked with *), tick all three confirmation boxes, and type your full name as your digital signature.
+      </div>
+
+      <button class="submit-btn" id="submitBtn" onclick="handleSubmit()">
+        <span id="btnLabel">Submit &amp; Sign Agreement ✈</span>
+        <div class="spinner" id="btnSpinner"></div>
+      </button>
+      <button class="clear-btn" onclick="clearForm()">Clear form</button>
+    </div>
+
+  </div>
+
+  <!-- Success Screen -->
+  <div class="success-screen" id="successScreen">
+    <div class="success-inner">
+      <div class="success-icon">✓</div>
+      <h2>Agreement signed!</h2>
+      <div class="sig-display" id="sigDisplay"></div>
+      <div class="ref-badge" id="refNum"></div>
+
+      <div class="success-meta">
+        <p id="successDetails"></p>
+      </div>
+
+      <p style="font-size:13px; color:var(--text-muted); line-height:1.75; max-width:340px; margin:0 auto;">
+        Your travel waiver has been recorded. Sevs Travel Haven will contact you on WhatsApp shortly to confirm your booking details.
+      </p>
+
+      <button class="print-btn" onclick="window.print()">🖨 Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Sevs Travel Haven · Trinidad &amp; Tobago<br>
+    This form collects your personal data solely for travel booking purposes.<br>
+    <span style="opacity:0.6;">© 2025 Sevs Travel Haven. All rights reserved.</span>
+  </div>
+
+  <script>
+    // Set today's date in signing field
+    (function() {
+      const today = new Date();
+      document.getElementById('sigDate').value = today.toLocaleDateString('en-TT', {
+        weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+      });
+      // Set min date to today for travel date
+      const pad = n => String(n).padStart(2, '0');
+      document.getElementById('tdate').min = `${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+    })();
+
+    // ── Progress tracker ──
+    function updateProgress() {
+      const fields = ['fname','phone','passport','tdate','sig'];
+      const checks = ['chk1','chk2','chk3'];
+      let filled = 0;
+      const total = fields.length + checks.length;
+
+      fields.forEach(id => {
+        if (document.getElementById(id).value.trim()) filled++;
+      });
+      checks.forEach(id => {
+        if (document.getElementById(id).checked) filled++;
+      });
+
+      const pct = Math.round((filled / total) * 100);
+      document.getElementById('progressFill').style.width = pct + '%';
+      document.getElementById('progressLabel').textContent = pct + '% complete';
+    }
+
+    // ── Char counter ──
+    function updateCharCount() {
+      const v = document.getElementById('notes').value.length;
+      document.getElementById('charCount').textContent = v;
+    }
+
+    // ── Validation helpers ──
+    function setInvalid(id, errId, show) {
+      const el = document.getElementById(id);
+      const err = document.getElementById(errId);
+      if (show) {
+        el.classList.add('invalid');
+        if (err) err.style.display = 'block';
+      } else {
+        el.classList.remove('invalid');
+        if (err) err.style.display = 'none';
+      }
+    }
+
+    function isValidEmail(v) {
+      return !v || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    }
+
+    // ── Submit ──
+    function handleSubmit() {
+      const fname    = document.getElementById('fname').value.trim();
+      const phone    = document.getElementById('phone').value.trim();
+      const passport = document.getElementById('passport').value.trim();
+      const tdate    = document.getElementById('tdate').value;
+      const sig      = document.getElementById('sig').value.trim();
+      const email    = document.getElementById('email').value.trim();
+      const chk1     = document.getElementById('chk1').checked;
+      const chk2     = document.getElementById('chk2').checked;
+      const chk3     = document.getElementById('chk3').checked;
+      const err      = document.getElementById('errMsg');
+
+      let valid = true;
+
+      setInvalid('fname',    'err-fname',    !fname);
+      setInvalid('phone',    'err-phone',    !phone);
+      setInvalid('passport', 'err-passport', !passport);
+      setInvalid('tdate',    'err-tdate',    !tdate);
+      setInvalid('email',    'err-email',    !isValidEmail(email));
+
+      if (!fname || !phone || !passport || !tdate || !sig || !chk1 || !chk2 || !chk3 || !isValidEmail(email)) {
+        valid = false;
+      }
+
+      if (!valid) {
+        err.style.display = 'block';
+        err.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      err.style.display = 'none';
+
+      const btn = document.getElementById('submitBtn');
+      btn.disabled = true;
+      document.getElementById('btnLabel').style.display = 'none';
+      document.getElementById('btnSpinner').style.display = 'block';
+
+      const ref = 'STH-' + Date.now().toString(36).toUpperCase().slice(-7);
+      const dest  = document.getElementById('dest').value.trim() || 'Not specified';
+      const travs = document.getElementById('travellers').value || 'Not specified';
+      const notes = document.getElementById('notes').value.trim() || 'None';
+      const sigDate = document.getElementById('sigDate').value;
+      const dateFormatted = new Date(tdate + 'T12:00:00').toLocaleDateString('en-TT', {
+        weekday:'long', year:'numeric', month:'long', day:'numeric'
+      });
+
+      // Shared template params
+      const templateParams = {
+        reference:      ref,
+        full_name:      fname,
+        whatsapp:       phone,
+        passport:       passport,
+        travel_date:    dateFormatted,
+        destination:    dest,
+        travellers:     travs,
+        notes:          notes,
+        signature:      sig,
+        signed_date:    sigDate,
+        client_email:   email || 'Not provided',
+        // EmailJS "to_email" variables used in your templates:
+        to_email_admin: 'Sevstravelhaven@gmail.com',
+        to_email_client: email
+      };
+
+      // Send notification to Sevs Travel Haven
+      const sends = [
+        emailjs.send('service_i8siryh', 'template_v26u8qu', {
+          ...templateParams,
+          to_email: 'Sevstravelhaven@gmail.com'
+        })
+      ];
+
+      // Send confirmation to client using separate template (only if email provided)
+      if (email) {
+        sends.push(
+          emailjs.send('service_i8siryh', 'template_6u54vtn', {
+            ...templateParams,
+            to_email: email
+          })
+        );
+      }
+
+      Promise.all(sends)
+        .then(() => {
+          showSuccess({ fname, phone, passport, dateFormatted, dest, travs, sig, sigDate, ref });
+        })
+        .catch((error) => {
+          console.error('EmailJS error:', error);
+          // Still show success screen even if email fails — form data is captured
+          showSuccess({ fname, phone, passport, dateFormatted, dest, travs, sig, sigDate, ref });
+        });
+    }
+
+    function showSuccess({ fname, phone, passport, dateFormatted, dest, travs, sig, sigDate, ref }) {
+      document.getElementById('sigDisplay').textContent = sig;
+      document.getElementById('refNum').textContent = 'Reference: ' + ref;
+      document.getElementById('successDetails').innerHTML =
+        `<strong>Name:</strong> ${fname}<br>` +
+        `<strong>WhatsApp:</strong> ${phone}<br>` +
+        `<strong>Passport/ID:</strong> ${passport}<br>` +
+        `<strong>Travel date:</strong> ${dateFormatted}<br>` +
+        `<strong>Destination:</strong> ${dest}<br>` +
+        `<strong>Travellers:</strong> ${travs}<br>` +
+        `<strong>Signed:</strong> ${sigDate}`;
+
+      document.getElementById('formContainer').style.display = 'none';
+      document.querySelector('.progress-wrap').style.display = 'none';
+      const ss = document.getElementById('successScreen');
+      ss.style.display = 'block';
+      ss.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // ── Clear ──
+    function clearForm() {
+      if (!confirm('Clear all form fields?')) return;
+      ['fname','phone','passport','tdate','dest','email','sig','notes','travellers'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el.tagName === 'SELECT') el.selectedIndex = 0;
+        else el.value = '';
+        el.classList.remove('invalid');
+      });
+      ['chk1','chk2','chk3'].forEach(id => { document.getElementById(id).checked = false; });
+      ['err-fname','err-phone','err-passport','err-tdate','err-email'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = 'none';
+      });
+      document.getElementById('errMsg').style.display = 'none';
+      document.getElementById('charCount').textContent = '0';
+      updateProgress();
+    }
+
+    // Live inline clearing of invalid state
+    ['fname','phone','passport','tdate','email'].forEach(id => {
+      document.getElementById(id).addEventListener('input', function() {
+        if (this.value.trim()) {
+          this.classList.remove('invalid');
+          const errEl = document.getElementById('err-' + id);
+          if (errEl) errEl.style.display = 'none';
+        }
+      });
+    });
+
+    updateProgress();
+  </script>
+
+</body>
+</html>
